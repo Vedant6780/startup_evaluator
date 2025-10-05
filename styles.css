@@ -1,0 +1,16 @@
+/* styles.css - small helpers */
+body { background-color: #f7fafc; }
+
+/* custom scrollbar for chat messages */
+#chatMessages::-webkit-scrollbar { width: 8px; }
+#chatMessages::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.12); border-radius: 8px; }
+
+/* message bubbles */
+.msg { max-width: 85%; padding: 10px 12px; border-radius: 12px; line-height: 1.3; white-space: pre-wrap; }
+.msg.agent { background: #f1f5f9; color: #0f172a; border-bottom-left-radius: 4px; }
+.msg.user { background: #4f46e5; color: white; margin-left: auto; border-bottom-right-radius: 4px; }
+
+/* responsive tweak */
+@media (max-width:640px) {
+  #chatPanel { width: 100% !important; }
+}

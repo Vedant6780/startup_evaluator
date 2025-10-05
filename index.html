@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Startup Assistant — Dashboard</title>
+
+  <!-- Tailwind CDN (easy) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Optional: Bootstrap CSS (you asked for it) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Your extra small CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-gray-50 font-sans" style="font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto">
+
+  <!-- NAVBAR -->
+  <nav class="bg-white border-b">
+    <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <div class="text-2xl font-bold">🚀 Startup Assistant</div>
+        <ul class="hidden md:flex gap-6 ml-6 text-sm text-gray-600">
+          <li><a href="#" class="hover:text-gray-900">Home</a></li>
+          <li><a href="#" class="hover:text-gray-900">About</a></li>
+        </ul>
+      </div>
+      <div class="text-sm text-gray-600">Minimal • Responsive • SaaS style</div>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="container mx-auto px-4 py-8">
+    <div class="mb-6">
+      <h1 class="text-3xl font-semibold">Choose an agent</h1>
+      <p class="text-gray-600 mt-1">Pick any assistant to evaluate, analyze market, mentor your business, or check technical feasibility.</p>
+    </div>
+
+    <!-- Cards grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Idea Evaluator -->
+      <div class="group bg-white rounded-2xl p-6 shadow hover:shadow-xl transition-transform transform hover:scale-[1.02]">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 p-2 rounded-lg bg-gradient-to-br from-indigo-50 to-indigo-100 flex items-center justify-center">
+            <!-- bulb icon -->
+            <svg class="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11 3a1 1 0 012 0v.5a7 7 0 01.7 13.9A2 2 0 0015 20v1a1 1 0 01-1 1H10a1 1 0 01-1-1v-1a2 2 0 00-.7-3.6A7 7 0 0111 3z" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold">Idea Evaluator</h3>
+            <p class="text-sm text-gray-500 mt-1">Quick evaluation of originality, market fit and risks.</p>
+          </div>
+        </div>
+        <div class="mt-4 flex justify-end">
+          <button data-agent="idea-evaluator" class="open-agent-btn px-4 py-2 rounded-lg bg-indigo-600 text-white hover:bg-indigo-700">Open</button>
+        </div>
+      </div>
+
+      <!-- Market Analyst -->
+      <div class="group bg-white rounded-2xl p-6 shadow hover:shadow-xl transition-transform transform hover:scale-[1.02]">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 p-2 rounded-lg bg-gradient-to-br from-emerald-50 to-emerald-100 flex items-center justify-center">
+            <!-- chart icon -->
+            <svg class="w-6 h-6 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 3v18h18M18 14V8m-6 12V4m-6 6v8" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold">Market Analyst</h3>
+            <p class="text-sm text-gray-500 mt-1">Audience, competitors, pricing and entry suggestions.</p>
+          </div>
+        </div>
+        <div class="mt-4 flex justify-end">
+          <button data-agent="market-analyst" class="open-agent-btn px-4 py-2 rounded-lg bg-emerald-600 text-white hover:bg-emerald-700">Open</button>
+        </div>
+      </div>
+
+      <!-- Business Mentor -->
+      <div class="group bg-white rounded-2xl p-6 shadow hover:shadow-xl transition-transform transform hover:scale-[1.02]">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 p-2 rounded-lg bg-gradient-to-br from-yellow-50 to-yellow-100 flex items-center justify-center">
+            <!-- compass icon -->
+            <svg class="w-6 h-6 text-yellow-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M12 2v6l4 4 6-4-4-4-6 4zM3 13l4 4 6-4 4 4v3H3v-7z" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold">Business Mentor</h3>
+            <p class="text-sm text-gray-500 mt-1">Strategy, growth, funding and operations guidance.</p>
+          </div>
+        </div>
+        <div class="mt-4 flex justify-end">
+          <button data-agent="business-mentor" class="open-agent-btn px-4 py-2 rounded-lg bg-yellow-600 text-white hover:bg-yellow-700">Open</button>
+        </div>
+      </div>
+
+      <!-- Technical Feasibility -->
+      <div class="group bg-white rounded-2xl p-6 shadow hover:shadow-xl transition-transform transform hover:scale-[1.02]">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 p-2 rounded-lg bg-gradient-to-br from-slate-50 to-slate-100 flex items-center justify-center">
+            <!-- gear icon -->
+            <svg class="w-6 h-6 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M12 15.5a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM19.4 15a7 7 0 00.6-2.5 7 7 0 00-.6-2.5l2.1-1.6-2-3.5-2.5 1a7 7 0 00-2.2-1.3L14 0H10l-.3 4.1a7 7 0 00-2.2 1.3l-2.5-1L3 7.4 5.1 9a7 7 0 000 5l-2.1 1.6 2 3.5 2.5-1a7 7 0 002.2 1.3L10 24h4l.3-4.1a7 7 0 002.2-1.3l2.5 1 2-3.5L19.4 15z"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold">Technical Feasibility</h3>
+            <p class="text-sm text-gray-500 mt-1">Tech stack, complexity, time and cost estimates.</p>
+          </div>
+        </div>
+        <div class="mt-4 flex justify-end">
+          <button data-agent="tech-feasibility" class="open-agent-btn px-4 py-2 rounded-lg bg-slate-600 text-white hover:bg-slate-700">Open</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- CHAT SIDE PANEL (hidden by default, slides in) -->
+  <div id="chatPanel" class="fixed top-0 right-0 h-full w-full sm:w-96 bg-white shadow-xl transform translate-x-full transition-transform z-50">
+    <header class="flex items-center justify-between p-4 border-b">
+      <div>
+        <h2 id="agentTitle" class="text-lg font-semibold">Agent</h2>
+        <p id="agentTagline" class="text-sm text-gray-500">Short tagline</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="closeBtn" title="Close" class="text-gray-500 hover:text-gray-800">✕</button>
+      </div>
+    </header>
+
+    <div id="chatMessages" class="p-4 overflow-y-auto" style="height: calc(100vh - 190px);">
+      <!-- messages will be appended here -->
+    </div>
+
+    <footer class="p-4 border-t">
+      <div class="flex gap-2 items-end">
+        <textarea id="userInput" rows="2" class="flex-1 rounded-lg border p-2 text-sm resize-none" placeholder="Type your idea or question..."></textarea>
+        <button id="sendBtn" class="px-4 py-2 rounded-lg bg-indigo-600 text-white hover:bg-indigo-700">Send</button>
+      </div>
+      <p class="text-xs text-gray-400 mt-2">This demo only simulates chat. Replace with your API call to connect an AI backend.</p>
+    </footer>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
